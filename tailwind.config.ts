@@ -9,6 +9,7 @@ const config: Config = {
         background: "hsl(var(--background))",
         surface: "hsl(var(--surface))",
         muted: "hsl(var(--muted))",
+        "muted-foreground": "hsl(var(--foreground) / .58)",
         border: "hsl(var(--border))",
         foreground: "hsl(var(--foreground))",
         accent: "hsl(var(--accent))",
